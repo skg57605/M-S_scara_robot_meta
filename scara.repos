@@ -1,0 +1,16 @@
+repositories:
+  # common_ws/src 폴더에 이 저장소를 복제하라는 의미
+  common_ws/src/arduino_interface:
+    type: git
+    url: https://github.com/skg57605/arduino_interface.git
+    version: main
+
+  # scara_ws/src 폴더에 이 저장소들을 복제하라는 의미
+  scara_ws/src/scara_control:
+    type: git
+    url: https://github.com/skg57605/scara_control.git
+    version: main
+  scara_ws/src/scara_description:
+    type: git
+    url: https://github.com/skg57605/scara_description.git
+    version: main
